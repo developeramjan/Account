@@ -395,16 +395,16 @@ export const SETUP_GUIDE_STEPS: GuideStep[] = [
     summaryEn:
       'This project already includes an automatic GitHub Pages workflow (.github/workflows/deploy.yml). Push the repository and turn on Pages to get a live URL.',
     actionsBn: [
-      'প্রজেক্টটি আপনার GitHub অ্যাকাউন্টে (যেমন: developeramjan) নতুন একটি Public রিপোজিটরিতে Push করুন।',
+      'প্রজেক্টটি আপনার GitHub অ্যাকাউন্টে (যেমন: developeramjan) একটি Public রিপোজিটরিতে Push করুন।',
       'রিপোজিটরির Settings → Pages মেনুতে যান।',
-      '"Build and deployment" সেকশনে Source হিসেবে "GitHub Actions" সিলেক্ট করুন।',
-      'Actions ট্যাবে ১-২ মিনিট অপেক্ষা করুন — ডিপ্লয় শেষ হলেই https://username.github.io/repo-name লিংকে অ্যাপটি লাইভ দেখতে পাবেন!',
+      '"Build and deployment" সেকশনে Source হিসেবে "GitHub Actions" সিলেক্ট করুন (নিচের Static HTML বা Jekyll-এ Configure ক্লিক করবেন না)।',
+      'Actions ট্যাবে "Deploy to GitHub Pages" সবুজ টিক দেখালেই https://username.github.io/repo-name লিংকে অ্যাপটি লাইভ চলবে!',
     ],
     actionsEn: [
       'Push this project to a Public repository under your GitHub account.',
       'Open Repository Settings → Pages.',
-      'Under "Build and deployment", select "GitHub Actions" as the Source.',
-      'Wait ~1–2 minutes in the Actions tab—your site will go live at https://username.github.io/repo-name.',
+      'Under "Build and deployment", select "GitHub Actions" as the Source (do not click Configure on Static HTML or Jekyll).',
+      'Once "Deploy to GitHub Pages" shows a green check in Actions, open https://username.github.io/repo-name.',
     ],
     tipBn:
       'রিপোজিটরির নাম আপনার username.github.io রাখলে সরাসরি https://username.github.io লিংকেই মূল ওয়েবসাইট হিসেবে লাইভ হবে।',
