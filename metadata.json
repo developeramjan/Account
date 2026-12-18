@@ -1,0 +1,6 @@
+{
+  "name": "GitCraft — GitHub Profile Studio",
+  "description": "Design your GitHub profile README with live preview, tech stack badges, stats widgets, and a complete Bangla & English step-by-step setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
